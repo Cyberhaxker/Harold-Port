@@ -18,5 +18,5 @@ export default defineConfig({
     usePolling: true,
     },
   },
-  base: "/Harold-port/",
+  base: "/Harold-Port/",
 })
