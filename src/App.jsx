@@ -2,6 +2,7 @@ import NavbarMain from "./components/navbar/NavbarMain"
 import HeroMain from "./components/HeroSection/HeroMain";
 import SubHeroSection from "./components/HeroSection/SubHeroSection";
 import AboutMain from "./components/AboutMeSection/AboutMain";
+import ExperienceMain from "./components/ExperienceSection/ExperienceMain";
 import SkillMain from "./components/SkillSection/SkillMain";
 import SubSkill from "./components/SkillSection/SubSkill";
 import ContactMeMain from "./components/ContactSection/ContactMeMain";
@@ -16,8 +17,9 @@ function App() {
       
        <NavbarMain />
        <HeroMain />
-       <AboutMain/> 
-       <SubHeroSection />
+        <AboutMain/> 
+        <ExperienceMain/>
+        <SubHeroSection />
        <SkillMain/>
        <SubSkill/>
        <ContactMeMain/>
