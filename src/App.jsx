@@ -7,28 +7,25 @@ import SubSkill from "./components/SkillSection/SubSkill";
 import ContactMeMain from "./components/ContactSection/ContactMeMain";
 import FooterMain from "./components/footer/FooterMain";
 import ExperienceMain from "./components/ExperienceSection/ExperienceMain";
+import { motion } from 'framer-motion';
 
 
 function App() {
 
   return (
 
-    <div className="bg-black">
-
-      <NavbarMain />
-      <HeroMain />
-      <AboutMain />
-      <SubHeroSection />
-      <SkillMain />
-      <SubSkill />
-      <ExperienceMain />
-      <ContactMeMain />
-      <FooterMain />
-
-
-
-    </div>
-  );
+    <motion.div>
+         <NavbarMain />
+         <HeroMain />
+         <AboutMain />
+         <SubHeroSection />
+         <SkillMain />
+         <SubSkill />
+         <ExperienceMain />
+         <ContactMeMain />
+         <FooterMain />
+    </motion.div>
+  );     
 }
 
 export default App;
