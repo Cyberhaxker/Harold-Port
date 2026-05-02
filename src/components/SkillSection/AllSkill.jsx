@@ -59,10 +59,10 @@ const skills = [
 
 const AllSkill = () => {
   return (
-    <Marquee speed={50} gradient={false} pauseOnHover={true}>
-        <div className='flex gap-4'>
+    <Marquee speed={60} gradient={false} pauseOnHover={true}>
+        <div className='flex gap-12 py-10 px-6'>
             {skills.map((item,index) => {
-                return ( <SingleSkill key={index} imgSvg={<item.icon />} />);
+                return ( <SingleSkill key={index} text={item.skill} imgSvg={<item.icon />} />);
             })}
         </div>
     </Marquee>

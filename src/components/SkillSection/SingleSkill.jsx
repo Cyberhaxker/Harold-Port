@@ -1,16 +1,18 @@
 import React from 'react'
+import { motion } from 'framer-motion'
 
 const SingleSkill = ({ text, imgSvg }) => {
   return (
-    <div className=''>
-        <div className='flex flex-col items-center gap-2 justify-evenly relative'>
-            <div className='bg-black text-cyan-400 text-shadow-lime-500 h-[90px] w-[90px] flex items-center justify-center rounded-[25%] hover:text-lime-400 duration-500 text-6xl border-[2px] border-lime-400'>
-                {imgSvg}
-            </div>
-            <p className='text-white font-bold'>{text}</p>
+    <motion.div 
+      whileHover={{ y: -10 }}
+      className='relative group flex flex-col items-center gap-4 mx-4 cursor-pointer'
+    >
+        <div className='absolute inset-0 bg-primary/20 blur-xl rounded-full opacity-0 group-hover:opacity-100 transition-opacity duration-500'></div>
+        <div className='relative bg-black/40 backdrop-blur-md text-white/50 h-[100px] w-[100px] flex items-center justify-center rounded-2xl group-hover:text-primary transition-all duration-500 text-6xl border border-white/10 group-hover:border-primary/50 shadow-xl'>
+            {imgSvg}
         </div>
-        
-    </div>
+        <p className='text-muted-foreground font-bold font-mono tracking-wider text-sm group-hover:text-white transition-colors duration-300'>{text}</p>
+    </motion.div>
   );
 };
 

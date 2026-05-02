@@ -6,8 +6,8 @@ import { motion } from 'framer-motion';
 
 const SkillMain = () => {
   return (
-  <div id='skills'>
-    <div className='max-w-[1200px] px-4 mx-auto min-h-[600px] mt-25 relative overflow-hidden'>
+  <section id='skills' className='py-24 relative overflow-hidden bg-[#060e20]'>
+    <div className='max-w-[1200px] px-4 mx-auto'>
       <motion.div
         initial={{ opacity: 0, y: 50 }}
         whileInView={{ opacity: 1, y: 0 }}
@@ -16,26 +16,16 @@ const SkillMain = () => {
       >
         <SkillText />
       </motion.div>
-      <motion.div 
-         initial={{ opacity: 0, scale: 0.8 }}
-         whileInView={{ opacity: 1, scale: 1 }}
-         viewport={{ once: true, amount: 0.2 }}
-         transition={{ duration: 0.8, delay: 0.2 }}
-         className='mt-[100px] p-10 absolute left-[50%] border-lime-400 -translate-x-[50%] w-full ml-2 lg:block sm:hidden'
-      >
-        <AllSkill />
-      </motion.div>
-      <motion.div 
-         initial={{ opacity: 0, x: -50 }}
-         whileInView={{ opacity: 1, x: 0 }}
-         viewport={{ once: true }}
-         transition={{ duration: 0.8, delay: 0.3 }}
-         className='sm:block lg:hidden'
-      >
-        <SkillSection/>
-      </motion.div>
+      
+      {/* Decorative glows */}
+      <div className='absolute top-[20%] left-[-10%] w-[500px] h-[500px] bg-[#73ffe3]/5 blur-[120px] rounded-full pointer-events-none' />
+      <div className='absolute bottom-[10%] right-[-10%] w-[400px] h-[400px] bg-[#ac89ff]/5 blur-[120px] rounded-full pointer-events-none' />
+
+      <div className='mt-12 relative z-10'>
+        <SkillSection />
+      </div>
     </div>
-  </div>);
+  </section>);
 };
 
 export default SkillMain;
