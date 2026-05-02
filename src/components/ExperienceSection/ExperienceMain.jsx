@@ -12,9 +12,9 @@ const ExperienceItem = ({ company, role, dates, details, index, logo }) => (
   >
     {/* Animated background gradient */}
     <div className="absolute inset-0 bg-gradient-to-r from-[#73ffe3]/10 via-[#ac89ff]/5 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500" />
-    
+
     <div className="relative bg-[#192540]/40 backdrop-blur-2xl p-8 rounded-2xl border border-white/5 group-hover:border-[#73ffe3]/30 transition-all duration-500 flex flex-col md:flex-row gap-8 items-start h-full shadow-2xl">
-      
+
       {/* Logo Section */}
       <div className="shrink-0">
         <div className="w-24 h-24 rounded-2xl bg-[#060e20]/60 backdrop-blur-md border border-white/10 flex items-center justify-center overflow-hidden shadow-xl group-hover:shadow-[#73ffe3]/10 group-hover:border-[#73ffe3]/40 transition-all duration-300">
@@ -32,7 +32,7 @@ const ExperienceItem = ({ company, role, dates, details, index, logo }) => (
       <div className="flex-1 w-full">
         <div className="flex flex-col md:flex-row md:justify-between md:items-start mb-4 gap-4">
           <div>
-            <motion.h3 
+            <motion.h3
               className="text-2xl font-bold text-[#dee5ff] group-hover:text-[#73ffe3] transition-colors duration-300"
             >
               {company}
@@ -48,7 +48,7 @@ const ExperienceItem = ({ company, role, dates, details, index, logo }) => (
 
         <ul className="space-y-4 mt-6">
           {details.map((detail, idx) => (
-            <motion.li 
+            <motion.li
               key={idx}
               initial={{ opacity: 0, x: -10 }}
               whileInView={{ opacity: 1, x: 0 }}
@@ -75,7 +75,7 @@ const ExperienceMain = () => {
       company: "Ministry of Health and Child Care of Zimbabwe",
       role: "Health Informatics Intern",
       dates: "August 2025 - July 2026",
-      logo: "https://upload.wikimedia.org/wikipedia/commons/e/e0/Coat_of_arms_of_Zimbabwe.svg",
+      logo: "/images/ministry.png",
       details: [
         "Optimizing Health Information Systems for improved data accuracy",
         "Implementing and managing Electronic Health Records (EHR) workflows",
@@ -90,7 +90,7 @@ const ExperienceMain = () => {
       {/* Background Glows */}
       <div className="absolute top-[-10%] left-[-10%] w-[40%] h-[40%] bg-[#73ffe3]/5 blur-[120px] rounded-full pointer-events-none" />
       <div className="absolute bottom-[-10%] right-[-10%] w-[40%] h-[40%] bg-[#ac89ff]/5 blur-[120px] rounded-full pointer-events-none" />
-      
+
       <div className="max-w-6xl mx-auto w-full relative z-10">
         <motion.div
           initial={{ opacity: 0, y: -20 }}
