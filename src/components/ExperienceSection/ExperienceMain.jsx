@@ -75,7 +75,7 @@ const ExperienceMain = () => {
       company: "Ministry of Health and Child Care of Zimbabwe",
       role: "Health Informatics Intern",
       dates: "August 2025 - July 2026",
-      logo: "/images/ministry.png",
+      logo: "/Harold-Port/images/ministry.png",
       details: [
         "Optimizing Health Information Systems for improved data accuracy",
         "Implementing and managing Electronic Health Records (EHR) workflows",
@@ -98,7 +98,7 @@ const ExperienceMain = () => {
           viewport={{ once: true }}
           className="text-center mb-20"
         >
-          <h2 className="text-5xl font-black uppercase tracking-[0.2em] text-transparent bg-clip-text bg-gradient-to-r from-[#73ffe3] to-[#ac89ff] inline-block">
+          <h2 className="text-3xl md:text-5xl font-black uppercase tracking-[0.2em] text-transparent bg-clip-text bg-gradient-to-r from-[#73ffe3] to-[#ac89ff] inline-block">
             Experience
           </h2>
           <div className="h-1.5 w-24 bg-gradient-to-r from-[#73ffe3] to-[#ac89ff] mx-auto mt-6 rounded-full" />

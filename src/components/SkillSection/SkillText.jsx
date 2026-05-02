@@ -8,8 +8,8 @@ const SkillText = () => {
         <Sparkles className="w-4 h-4" />
         <span>02. Expertise</span>
       </div>
-      <h2 className='text-5xl lg:text-7xl font-headline font-bold text-white mb-6 leading-tight relative'>
-        My <span className='text-transparent bg-clip-text bg-gradient-to-r from-primary to-secondary'>Skills</span>
+      <h2 className='text-3xl md:text-5xl lg:text-7xl font-headline font-bold text-white mb-6 leading-tight relative'>
+        My <span className='text-transparent bg-clip-text bg-gradient-to-r from-[#73ffe3] to-[#ac89ff]'>Skills</span>
       </h2>
       <p className='text-lg text-muted-foreground font-medium max-w-[800px] mx-auto leading-relaxed'>
         I specialize in Artificial Intelligence, Machine Learning, Deep Learning, and Full-Stack Development. 

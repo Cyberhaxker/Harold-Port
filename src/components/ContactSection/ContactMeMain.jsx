@@ -18,7 +18,7 @@ const ContactMeMain = () => {
            transition={{ duration: 0.8 }}
            className="text-center relative z-10 mb-16"
         >
-          <h2 className="text-5xl font-black uppercase tracking-[0.2em] text-transparent bg-clip-text bg-gradient-to-r from-[#73ffe3] to-[#ac89ff] inline-block">
+          <h2 className="text-3xl md:text-5xl font-black uppercase tracking-[0.2em] text-transparent bg-clip-text bg-gradient-to-r from-[#73ffe3] to-[#ac89ff] inline-block">
             Get In Touch
           </h2>
           <div className="h-1.5 w-24 bg-gradient-to-r from-[#73ffe3] to-[#ac89ff] mx-auto mt-6 rounded-full" />

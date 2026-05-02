@@ -10,9 +10,9 @@ const AboutMeText = () => {
           <span>01. About Me</span>
         </div>
         
-        <h3 className='text-5xl lg:text-7xl font-headline font-bold text-white mb-6 leading-[1.1] relative'>
+        <h3 className='text-3xl md:text-5xl lg:text-7xl font-headline font-bold text-white mb-6 leading-[1.1] relative'>
           Architecting <br/>
-          <span className='text-transparent bg-clip-text bg-gradient-to-r from-primary via-tertiary to-secondary'>
+          <span className='text-transparent bg-clip-text bg-gradient-to-r from-[#73ffe3] via-[#ac89ff] to-[#73ffe3] animate-gradient-x'>
             Decision Engines
           </span>
         </h3>

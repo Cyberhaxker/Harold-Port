@@ -3,20 +3,19 @@ import { motion } from 'framer-motion'
 
 const AboutMePic = () => {
   return (
-    <div className='relative sm:hidden md:flex justify-center items-center h-[550px] w-full'>
+    <div className='relative flex justify-center items-center h-[550px] w-full mt-12 md:mt-0'>
         {/* Decorative background glows */}
-        <div className='absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[350px] h-[350px] bg-primary/20 blur-[100px] rounded-full' />
-        <div className='absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[250px] h-[250px] bg-secondary/20 blur-[80px] rounded-full' />
+        <div className='absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[300px] h-[300px] md:w-[350px] md:h-[350px] bg-[#73ffe3]/10 blur-[100px] rounded-full' />
         
         {/* Main image container */}
         <motion.div 
             whileHover={{ scale: 1.05, rotate: 0 }}
-            className='relative z-10 w-[300px] h-[450px] rounded-[30px] border border-white/20 bg-white/5 backdrop-blur-sm overflow-hidden shadow-[0_20px_50px_rgba(0,0,0,0.5)] transition-all duration-500 rotate-2'
+            className='relative z-10 w-[280px] h-[400px] md:w-[300px] md:h-[450px] rounded-[30px] border border-white/20 bg-white/5 backdrop-blur-sm overflow-hidden shadow-[0_20px_50px_rgba(0,0,0,0.5)] transition-all duration-500 md:rotate-2'
         >
           {/* Inner gradient border simulation */}
-          <div className='absolute inset-0 rounded-[30px] border border-primary/30 z-20 pointer-events-none' />
+          <div className='absolute inset-0 rounded-[30px] border border-[#73ffe3]/30 z-20 pointer-events-none' />
           
-          <img src="images/Mambo.png" alt="about me pic" 
+          <img src="/Harold-Port/images/Mambo.png" alt="about me pic" 
           className='w-full h-full object-cover grayscale hover:grayscale-0 transition-all duration-700 opacity-90 hover:opacity-100'/>
           
           <div className='absolute bottom-0 left-0 w-full h-[60%] bg-gradient-to-t from-background via-background/80 to-transparent z-10 opacity-70 pointer-events-none' />
