@@ -19,7 +19,7 @@ const AboutMeText = () => {
         
         <div className='space-y-6 text-muted-foreground text-lg leading-relaxed mb-8'>
           <p>
-            Hello World! I am an aspiring AI/ML engineer with a profound passion for building intelligent computer systems that solve real-world complexities. 
+            Hello World! I am an aspiring Data Scientist or Data Engineer with a profound passion for building intelligent computer systems that solve real-world complexities. 
           </p>
           <p>
             Driven by creativity and continuous innovation, I focus on delivering high-quality, architecturally robust solutions. Currently pursuing my BSc Honors in <span className='text-primary opacity-90 font-medium'>Data Science and Informatics</span> at Midlands State University, graduating in 2027.

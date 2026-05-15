@@ -4,7 +4,7 @@ function HeroText() {
   return (
     <div className='flex flex-col gap-4 justify-center md:text-left text-center w-full md:max-w-[600px]'>
       <h2 className='text-sm md:text-lg lg:text-2xl uppercase tracking-[0.3em] text-[#73ffe3] font-black'>
-        AI/ML Engineer
+        Data Scientist/Engineer
       </h2>
       <h1 className='text-4xl md:text-5xl lg:text-7xl font-black text-white leading-tight'>
         Harold G. <br/>
