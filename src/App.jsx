@@ -8,6 +8,7 @@ import ContactMeMain from "./components/ContactSection/ContactMeMain";
 import FooterMain from "./components/footer/FooterMain";
 import ExperienceMain from "./components/ExperienceSection/ExperienceMain";
 import { motion } from 'framer-motion';
+import SpotifyPlayer from "./components/SpotifyPlayer";
 
 
 function App() {
@@ -24,6 +25,7 @@ function App() {
          <ExperienceMain />
          <ContactMeMain />
          <FooterMain />
+         <SpotifyPlayer />
     </motion.div>
   );     
 }
